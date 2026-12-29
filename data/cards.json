@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "titulo": "Resumen de la web",
+    "descripcion": "Presentación general del proyecto IDEAS, sus objetivos, secciones y contenidos.",
+    "url": "resumen.html",
+    "categoria": "Presentación"
+  },
+  {
+    "id": 2,
+    "titulo": "Métodos de contacto",
+    "descripcion": "Canales y herramientas para contactar: correo electrónico, formularios, redes sociales y otros medios.",
+    "url": "contactos.html",
+    "categoria": "Comunicación"
+  }
+]
